@@ -152,7 +152,7 @@
     {
       "module_id": "m6-revision-lab",
       "title": "Lab: revision and practice round",
-      "best_percent": null,
+      "best_percent": 15,
       "needed_percent": 60,
       "passed": false
     }
