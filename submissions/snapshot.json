@@ -3,16 +3,16 @@
   "content_id": "dsa-six-patterns",
   "content_version": "1.0.0",
   "course_commit": "9ffbbd0d905c1f84886d9190764e0ebee9c31695",
-  "generated_at": "2026-12-16T09:16:30Z",
+  "generated_at": "2026-12-16T09:17:50Z",
   "installation_id": "aa5c13a3-46ca-4068-881b-92c06e7b1fab",
   "integrity_flags": [],
-  "log_head_hash": "a91f33829f0883637b5c5f48cc1ef9b4a3f1ba7a38aec71ba965a25153049c11",
-  "log_head_seq": 110,
-  "previous_commit": "0f3be00781b0d0becd291dfe9639fe51fb349d47",
-  "previous_snapshot_hash": "b9e57ba4ade7f3f132be2fba9cef33d9c6dcee8cfdbdb050e282f20584288bc9",
+  "log_head_hash": "3c1a593790e5ac8ffe3c304d39d0d4fc0c8ef4e9a07b723b4298c09252bfa07e",
+  "log_head_seq": 112,
+  "previous_commit": "af9209d648b80c72f132baf5a2bbf33ed08cd9f7",
+  "previous_snapshot_hash": "74bd29c6a2dbb7b8791bde5f815a8ca71434bce6ff87646b3d3b188912358190",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "90d44830-4690-499e-81e3-9559a4b0b378",
+  "snapshot_id": "90225423-fb1a-4c2b-a6cc-e9774863a41a",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -703,9 +703,12 @@
           },
           {
             "activity_id": "m6-valid-anagram",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 2,
+            "best_score": {
+              "max": 3,
+              "score": 3
+            },
+            "passed": true
           },
           {
             "activity_id": "m6-which-1",
@@ -735,13 +738,13 @@
             "passed": true
           }
         ],
-        "activities_passed": 5,
+        "activities_passed": 6,
         "activities_total": 17,
         "best_assessment": null,
         "module_id": "m6-revision-lab"
       }
     ],
-    "xp_total": 408
+    "xp_total": 413
   },
   "work_files": [
     "work/m1-big-o-hashing/m1-contains-duplicate.py",
@@ -765,6 +768,7 @@
     "work/m5-recursion-trees-grids/m5-flood-fill.py",
     "work/m5-recursion-trees-grids/m5-islands.py",
     "work/m5-recursion-trees-grids/m5-max-depth.py",
-    "work/m5-recursion-trees-grids/m5-power-of-two.py"
+    "work/m5-recursion-trees-grids/m5-power-of-two.py",
+    "work/m6-revision-lab/m6-valid-anagram.py"
   ]
 }
